@@ -1,0 +1,15 @@
+Name: Sathwik Murarishetti
+Location: Pajjur Village, Nalgonda District, Telangana, India
+Education: Bachelor of Technology (B.Tech) in Electronics and Communication Engineering from [Your College Name], [Year of Graduation]
+Skills:
+  - Programming Languages: Java, Python, C
+  - Database: MySQL
+  - Web Development: HTML, CSS, Basic React
+ 
+Professional Interests: Artificial Intelligence, Frontend Development, Database Management, Software Development
+Projects:
+  - Dark-TRACER: Early Detection Framework for Malware Activity using URL analysis and anomaly detection
+  - Portfolio Website: Frontend website showcasing personal projects and skills
+Hobbies: Reading technical blogs, Coding, Playing Chess, Listening to Music, Exploring new technologies
+Strengths: Quick learner, Problem-solving, Team Player, Attention to detail
+Career Objective: To build a successful career in IT, applying my programming and problem-solving skills to contribute to innovative projects, learn continuously, and grow professionally.
